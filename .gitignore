@@ -1,0 +1,36 @@
+# Local settings and private state
+/settings.json
+/settings.tmp
+/window.lock
+/device.txt
+/logs/
+tmp/
+.env
+.env.*
+*.log
+*.tmp
+*.local
+*.wav
+*.pcm
+*.part
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.pytest_cache/
+# ESP-IDF products. Include only the two RAM images and checksums.
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+*.elf
+*.map
+/voice/deps/
+/voice/model/*.onnx
+/voice/model/tokens.txt
+/voice/model/chunks/
+/voice/model/*.bz2
+/voice/model/*.tmp
+/voice/model/*.zip
